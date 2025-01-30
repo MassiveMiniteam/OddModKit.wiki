@@ -5,4 +5,8 @@
 ## clone or fork repo
 ## generate solution
 ## start project
-## setup and build examples
+
+***
+
+## create new empty mod
+## build mod
