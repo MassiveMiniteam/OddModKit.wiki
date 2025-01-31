@@ -2,6 +2,7 @@
 ## Loc & LocCore module
 ## naming conventions
 ## Lockstep
+## FFixed & FFixed64
 ## Commands
 ## Desyncs
 ## Simulation vs Presentation
