@@ -2,4 +2,6 @@
 ## Chunks
 ## Grid
 ## Generators
+## BiomeConfig
+## CellConfig
 ## NoiseGraph
