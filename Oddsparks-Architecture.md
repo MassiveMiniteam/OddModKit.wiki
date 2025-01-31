@@ -7,3 +7,6 @@
 ## Simulation vs Presentation
 ## SimulationActor
 ## Serialization & Savegame
+## Input
+## UI
+## Localization
