@@ -1,5 +1,5 @@
 ## Disclaimer, dont judge
-## Loc vs LocCore module
+## Loc & LocCore module
 ## naming conventions
 ## Lockstep
 ## Commands
