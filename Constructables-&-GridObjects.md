@@ -1,2 +1,3 @@
 ## ConstructableConfig
 ## GridObject
+## Placementrules
