@@ -43,7 +43,9 @@ Schedules commands and handles the distribution. It also manages the fixed tickr
 Manages the SimulationActors, registeres, deregisteres and ticks them.
 
 ## Serialization & Savegame
-
+All properties in the simulation need to be marked as "SaveGame" to make it saved in the savegame. All command properties also needs to be marked as SaveGame otherwise it will not properly serialize the variables and desync.
+The savegame only saves the SimulationActors and SimulationObjects. It is compressed.
+All savegames have a "_meta" equivalent to save metadata like duration and show it in the savegame list.
 
 ## Input
 
