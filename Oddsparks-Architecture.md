@@ -48,9 +48,13 @@ The savegame only saves the SimulationActors and SimulationObjects. It is compre
 All savegames have a "_meta" equivalent to save metadata like duration and show it in the savegame list.
 
 ## Input
+Inputs are handle with DataAssets **InputAction**. It provides events **OnInputActionStateChanged** and **OnInputAxisStateChanged**. Input actions are remappable.
 
 ## InputContexts
+The InputContextSubsystem handles a stack of InputContainers that contains one ore more instances of InputContexts. You can push and pop InputContexts or containers. To handle the train building for example, the container contains a move InputContext for moving the player, the TrainPoleBuildInputContext and some other for camera movement etc.
 
 ## UI
+The class **NavUserWidget** handles our UI. Calling **Show** adds it to the viewport. NavUserWidgets provide a function **OnGainFocus** and **OnProcessInput**. NavVerticalBox, NavHorizontalBox and NavUniformGrid give their input further down to the children. This provides navigation and input with controller as well as mouse clicks with NavButton.
 
 ## Localization
+Localization is done via StringTables and the LocalizationDashboard. The game is setup to chunk and stage "Game" localization targets.
