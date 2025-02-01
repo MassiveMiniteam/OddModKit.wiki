@@ -10,7 +10,7 @@ We split the project into two core modules, **LocCore** and **Loc**. LocCore has
 Oddsparks is using a deterministic Lockstep. We separate everything between the **Simulation** and **Presentation**. In multiplayer all cients receive the same inputs of all clients and simulate the next frame. Since it is deterministic, all clients calculate the same result. That means no game objects need to be synchronized - only the initial savegame and a command for each frame. To be deterministic across all architectures, floating point operations are prohibited. **Everything** has to be deterministic meaning randoms need to be correctly seeded and the simulation cannot operate on non simulation data (like reading mouse input, animation notifies, timers, etc.). For floating point operations there is a deterministic fixed point implementation **Fixed** and **Fixed64**.
 
 ### Simulation
-The Simulation ticks with fixed 10 fps. For a frame to be allowed to tick, it needs a command from all clients. It will halt the simulation until that is the case. The clients send their commands to the hosting client which distributes them to all clients. The simulation has no visuals and will always run independet of where the player is (except regarding world generation).
+The Simulation ticks with fixed 10 fps. For a frame to be allowed to tick, it needs a command from all clients. It will halt the simulation until that is the case. The clients send their commands to the hosting client which distributes them to all clients. The simulation has no visuals and will always run independet of where the player is (except regarding world generation).<br>
 The simulation actually distributes the single lockstep frame (ticking all SimulationActors) over the 100ms. In singleplayer the subticks is based on the current framerate, in multiplayer its 6 subticks.
 
 ### Presentation
@@ -43,8 +43,8 @@ Schedules commands and handles the distribution. It also manages the fixed tickr
 Manages the SimulationActors, registeres, deregisteres and ticks them.
 
 ## Serialization & Savegame
-All properties in the simulation need to be marked as "SaveGame" to make it saved in the savegame. All command properties also needs to be marked as SaveGame otherwise it will not properly serialize the variables and desync.
-The savegame only saves the SimulationActors and SimulationObjects. It is compressed.
+All properties in the simulation need to be marked as "SaveGame" to make it saved in the savegame. All command properties also needs to be marked as SaveGame otherwise it will not properly serialize the variables and desync.<br>
+The savegame only saves the SimulationActors and SimulationObjects. It is compressed.<br>
 All savegames have a "_meta" equivalent to save metadata like duration and show it in the savegame list.
 
 ## Input
