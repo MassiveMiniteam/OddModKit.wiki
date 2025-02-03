@@ -2,7 +2,7 @@
 
 ## Loc & LocCore module
 We split the project into two core modules, **LocCore** and **Loc**. LocCore has the core code of the Lockstep (see below), Serialization and Networking.<br>
-**"Loc"** was the project and working title before we decided on **Oddsparks**. It is not trivial to rename an unreal project so the name stayed.
+**"Loc"** was the project and working title before we decided on **"Oddsparks"**. It is not trivial to rename an unreal project so the name stayed.
 
 ## Naming conventions
 [https://github.com/Allar/ue5-style-guide](https://github.com/Allar/ue5-style-guide)
