@@ -2,9 +2,9 @@
 For the **Content**:
 * Content
   * LOC
-   * This is the whole game
+    * This is the whole game
   * Mods
-   * TestMod
+    * TestMod
 ## ModBase
 ## ModSettings
 ## ModSettingsWidget
