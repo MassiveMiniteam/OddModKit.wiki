@@ -1,2 +1,4 @@
 ## FItemStack
 ## InventoryComponent
+## BaseResource
+## CarryComponent
