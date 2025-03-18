@@ -50,6 +50,8 @@
 - Create a new folder under /Content/Mods/ for example "TestMod" <br>
 ![image](https://github.com/user-attachments/assets/4cb2285b-16fc-4c50-9c65-5c9392c25bd3)
 - In the folder, create a new Blueprint of type "ModBase" and call it "ModBase"<br>
+Make sure to pick the top "ModBase", the other below are from other Mods!<br>
+![image](https://github.com/user-attachments/assets/49ee50e6-d65b-4dfe-bb21-8826b4c3cb10)
 ![image](https://github.com/user-attachments/assets/7267eb87-786b-408d-838f-d77ff472713b)
 - Create another Blueprint of type "Mod Simulation Actor" and name it "BP_S_TestMod"
 - Open it and override the function "OnSimulationBegin"
