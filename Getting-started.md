@@ -77,9 +77,14 @@ Make sure to pick the top "ModBase", the other below are from other Mods!<br>
 ![image](https://github.com/user-attachments/assets/4671d96b-c6ea-448f-af82-f68c7361874c)
 - Press "Build" to build your mod, this might take a bit of time initially (there might be quite a few warnings related to our dummy file system)
 - When it finished, start the game by pressing the "Launch Game" button in the Mod Builder Window
+- Select "Mods" in the main menu, enable your mod and click "Accept"<br>
+![image](https://github.com/user-attachments/assets/c40d07af-f198-4312-9de7-7f45c3bd45ed)
+- Start a game and observe your log when the game loads.
 
 ## upload mod
+- Make sure steam is running and with the editor open shows "Oddsparks" as running (dont actually start it)
 - Click "Create Steam Item" this should create the steam item in the workshop
-- Click "Upload To Steam" and select "Build before"
+- Click "Upload To Steam" and select "Build before" if you want to rebuild (or if you havent yet)
 ![image](https://github.com/user-attachments/assets/a24fae31-a240-4d76-b479-1800f0a7c7a3)
-- Click "Upload"
+- Click "Upload", your mod should show up here [Workshop](https://steamcommunity.com/workshop/browse/?appid=1817800&browsesort=trend&section=readytouseitems)
+- If you want to make your mod public you can switch the visibility in steam to public
