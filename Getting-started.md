@@ -37,5 +37,33 @@
 - Wait until Unreal opens
 - Oddsparks should be shown as running in steam now
 
+## setup editor
+- Find "EUW_Builder" in the Content Browser under /Content/Editor/EUW_Builder, right click it and select "Run Editor Utility Widget"
+![image](https://github.com/user-attachments/assets/2794759b-4a99-45c1-815b-aeed40166e9d)
+- Dock it - this is the main editor tool to build mods
+![image](https://github.com/user-attachments/assets/05d03271-3e37-49e9-93c1-baf71e730868)
+- Go to the ModKit Developer Settings by clicking the "Open Settings" button in the Mod Builder Window
+![image](https://github.com/user-attachments/assets/1edf0184-23e5-4160-be77-997be5328ea8)
+- Set the "Oddsparks Steam Directory" to your Oddsparks installation directory
+
 ## create new empty mod
-## build mod
+- Create a new folder under /Content/Mods/ for example "TestMod" <br>
+![image](https://github.com/user-attachments/assets/4cb2285b-16fc-4c50-9c65-5c9392c25bd3)
+- In the folder, create a new Blueprint of type "ModBase" and call it "ModBase"<br>
+![image](https://github.com/user-attachments/assets/7267eb87-786b-408d-838f-d77ff472713b)
+- Create a new DataAsset of type "PrimaryAssetLabel" and call it "CookRule_TestMod"
+![image](https://github.com/user-attachments/assets/e9a3ca64-6e7d-4e90-a8e0-6a62d3c22844)
+- Set the values as follows, choose a ChunkID that is >= 10
+![image](https://github.com/user-attachments/assets/9bd6dcff-4025-42ed-ad12-190bdad7ac3b)
+
+- Go to the ModKit Developer Settings by clicking the "Open Settings" button in the Mod Builder Window
+- Add a new Entry to the "Mod Definitions" and fill in as follows
+![image](https://github.com/user-attachments/assets/43d870e3-5160-4717-8113-3ac00e6d53e4)
+- Make sure to choose the previously chosen ChunkId and that "ModId" and "Manifest.Id" is the folder name of your mod
+- Click the "Refresh" button in the Mod Builder Window
+- Your mod should show up like this:<br>
+![image](https://github.com/user-attachments/assets/4671d96b-c6ea-448f-af82-f68c7361874c)
+- Click "Create Steam Item" this should create the steam item in the workshop
+- Click "Upload To Steam" and select "Build before"
+![image](https://github.com/user-attachments/assets/a24fae31-a240-4d76-b479-1800f0a7c7a3)
+- Click "Upload"
