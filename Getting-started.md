@@ -51,6 +51,15 @@
 ![image](https://github.com/user-attachments/assets/4cb2285b-16fc-4c50-9c65-5c9392c25bd3)
 - In the folder, create a new Blueprint of type "ModBase" and call it "ModBase"<br>
 ![image](https://github.com/user-attachments/assets/7267eb87-786b-408d-838f-d77ff472713b)
+- Create another Blueprint of type "Mod Simulation Actor" and name it "BP_S_TestMod"
+- Open it and override the function "OnSimulationBegin"
+![image](https://github.com/user-attachments/assets/83d45049-44af-41ba-b46b-674d3269c01a)
+- Not needed but always a good habit to add a parent call
+![image](https://github.com/user-attachments/assets/0c4ff70f-ef9b-4786-99b5-592969b462a9)
+- Add a print string like this
+![image](https://github.com/user-attachments/assets/6f201cc6-4382-4a0e-a0f7-4f4c430330f6)
+
+
 - Create a new DataAsset of type "PrimaryAssetLabel" and call it "CookRule_TestMod"
 ![image](https://github.com/user-attachments/assets/e9a3ca64-6e7d-4e90-a8e0-6a62d3c22844)
 - Set the values as follows, choose a ChunkID that is >= 10
@@ -63,6 +72,10 @@
 - Click the "Refresh" button in the Mod Builder Window
 - Your mod should show up like this:<br>
 ![image](https://github.com/user-attachments/assets/4671d96b-c6ea-448f-af82-f68c7361874c)
+- Press "Build" to build your mod, this might take a bit of time initially
+- When it finished, start the game by pressing the "Launch Game" button in the Mod Builder Window
+
+## upload mod
 - Click "Create Steam Item" this should create the steam item in the workshop
 - Click "Upload To Steam" and select "Build before"
 ![image](https://github.com/user-attachments/assets/a24fae31-a240-4d76-b479-1800f0a7c7a3)
