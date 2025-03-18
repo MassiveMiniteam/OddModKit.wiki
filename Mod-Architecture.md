@@ -36,4 +36,7 @@ Similarly you can use **Override Object Paths** to override existing assets in t
 
 
 ## ModSettingsWidget
+todo
+
 ## ModSimulationActor
+Behaves like other SimulationActors (see [[Oddsparks Architecture|Oddsparks-Architecture]]) and will be spawned on savegame load if they dont exist.
