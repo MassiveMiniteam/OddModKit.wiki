@@ -14,7 +14,6 @@
 - Install the latest 5.5 engine
 ![image](https://github.com/user-attachments/assets/98ade530-5d89-458e-9971-9eb7b35369c3)
 - Launch the engine once to install prerequisites
-![image](https://github.com/user-attachments/assets/3ce9af60-bde9-4457-81bb-f1a76c01f4b8)
 
 
 ## clone or fork repo
@@ -27,9 +26,12 @@
 
 
 ## start project
-- Open the "Loc.uproject" with Visual Studio 2022
-
-***
+- Open the "Loc.uproject" with Unreal Engine
+ - if the file extension is not recognized, kill the Epic Games Launcher and restart it to get the popup:
+![image](https://github.com/user-attachments/assets/3ce9af60-bde9-4457-81bb-f1a76c01f4b8)
+- Build missing modules<br>
+![image](https://github.com/user-attachments/assets/6f25166c-031c-4c56-b6d4-27f850a8c175)
+- Wait until Unreal opens
 
 ## create new empty mod
 ## build mod
