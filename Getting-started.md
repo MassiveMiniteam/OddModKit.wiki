@@ -58,9 +58,10 @@
 ![image](https://github.com/user-attachments/assets/0c4ff70f-ef9b-4786-99b5-592969b462a9)
 - Add a print string like this
 ![image](https://github.com/user-attachments/assets/6f201cc6-4382-4a0e-a0f7-4f4c430330f6)
+- Open your "ModBase" and add your BP_S_TestMod to the "Mod Simulation Actor Classes"
+![image](https://github.com/user-attachments/assets/64150dd0-1478-4293-9278-af4bd332b1c7)
 
-
-- Create a new DataAsset of type "PrimaryAssetLabel" and call it "CookRule_TestMod"
+- Create a new DataAsset to the folder of type "PrimaryAssetLabel" and call it "CookRule_TestMod"
 ![image](https://github.com/user-attachments/assets/e9a3ca64-6e7d-4e90-a8e0-6a62d3c22844)
 - Set the values as follows, choose a ChunkID that is >= 10
 ![image](https://github.com/user-attachments/assets/9bd6dcff-4025-42ed-ad12-190bdad7ac3b)
@@ -72,7 +73,7 @@
 - Click the "Refresh" button in the Mod Builder Window
 - Your mod should show up like this:<br>
 ![image](https://github.com/user-attachments/assets/4671d96b-c6ea-448f-af82-f68c7361874c)
-- Press "Build" to build your mod, this might take a bit of time initially
+- Press "Build" to build your mod, this might take a bit of time initially (there might be quite a few warnings related to our dummy file system)
 - When it finished, start the game by pressing the "Launch Game" button in the Mod Builder Window
 
 ## upload mod
