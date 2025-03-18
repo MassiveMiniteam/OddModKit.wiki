@@ -92,4 +92,4 @@ Make sure to pick the top "ModBase", the other below are from other Mods!<br>
 - If you want to make your mod public you can switch the visibility in steam to public
 
 ## Done
-- Continue [[Dummy Assets|Dummy-Assets]] and [[Mod Architecture|Mod-Architecture]]
+- Continue [[Dummy Assets|Dummy-Assets]], [[Mod Architecture|Mod-Architecture]] and [[Oddsparks Architecture|Oddsparks-Architecture]]
