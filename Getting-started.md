@@ -24,14 +24,18 @@
 - Wait until it finishes, this should complete without errors and should create a "Loc.sln" solution file<br>
 ![image](https://github.com/user-attachments/assets/f51621dc-23cf-4cf2-ba68-e5c1f6e63963)
 
+## setup steam
+- log into steam
+- install Oddsparks
 
 ## start project
-- Open the "Loc.uproject" with Unreal Engine
  - if the file extension is not recognized, kill the Epic Games Launcher and restart it to get the popup:
 ![image](https://github.com/user-attachments/assets/3ce9af60-bde9-4457-81bb-f1a76c01f4b8)
+- Run "Run.bat" to open Unreal
 - Build missing modules<br>
 ![image](https://github.com/user-attachments/assets/6f25166c-031c-4c56-b6d4-27f850a8c175)
 - Wait until Unreal opens
+- Oddsparks should be shown as running in steam now
 
 ## create new empty mod
 ## build mod
