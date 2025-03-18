@@ -1,4 +1,7 @@
-## Disclaimer, dont judge
+## Disclaimer
+Please keep in mind that this project is a real world game project with 20+ people working on it for more than 3 years.<br>
+It is messy in some parts.<br>
+You will be fine.
 
 ## Loc & LocCore module
 We split the project into two core modules, **LocCore** and **Loc**. LocCore has the core code of the Lockstep (see below), Serialization and Networking.<br>
