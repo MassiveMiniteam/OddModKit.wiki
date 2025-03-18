@@ -6,6 +6,11 @@ For the **Content**:
   * Mods
     * TestModA
     * TestModB
+
+## UHT Headers
+We use a tool to generate the C++ headers of our code. We don't ship the gameplay code but basically everything around it for you to know how types and functions look like. You can call them but they will only work within the runtime.<br>
+The tool exposes a bit more properties so it might show cached properties that you dont really want to set in design time.
+
 ## ModBase
 ModBase is the entry point of every mod. It needs to be implemented in a blueprint called "ModBase".<br>
 You can implement **OnModEnabled** and **OnModDisabled** to react to the mod beeing loaded and unloaded. Like changing CDOs or something else. <br>
@@ -22,5 +27,13 @@ You can call the **RegisterObjectForOverride** function to serialize objects bef
 Similarly you can use **Override Object Paths** to override existing assets in the game with your own. This is useful if you want to change StatContainers for rebalancing or generally change DataAssets. This feature is a bit experimental and might not correctly work for more complex assets.
 
 ## ModSettings
+
+**OnSettingsCreated** is called when the settings were newly created. Use this for more complex default logic.<br>
+**OnSettingsLoaded** is called when the settings loaded on game start, you can use versioning to migrate data.<br>
+**OnSettingsWantToSave** is called before saving (usually when the user exists the settings screen). <br>
+**Important** all variables need to be marked as "SaveGame"<br>
+![image](https://github.com/user-attachments/assets/9b33f8f7-f931-4105-97a6-16ef222283dc)
+
+
 ## ModSettingsWidget
 ## ModSimulationActor
