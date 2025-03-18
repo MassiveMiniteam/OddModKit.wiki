@@ -38,7 +38,7 @@
 - Oddsparks should be shown as running in steam now
 
 ## setup editor
-- Find "EUW_Builder" in the Content Browser under /Content/Editor/EUW_Builder, right click it and select "Run Editor Utility Widget"
+- Find "EUW_Builder" in the Content Browser under /Content/Editor/EUW_Builder, right click it and select "Run Editor Utility Widget"<br>
 ![image](https://github.com/user-attachments/assets/2794759b-4a99-45c1-815b-aeed40166e9d)
 - Dock it - this is the main editor tool to build mods
 ![image](https://github.com/user-attachments/assets/05d03271-3e37-49e9-93c1-baf71e730868)
@@ -56,7 +56,7 @@ Make sure to pick the top "ModBase", the other below are from other Mods!<br>
 - Create another Blueprint of type "Mod Simulation Actor" and name it "BP_S_TestMod"
 - Open it and override the function "OnSimulationBegin"
 ![image](https://github.com/user-attachments/assets/83d45049-44af-41ba-b46b-674d3269c01a)
-- Not needed but always a good habit to add a parent call
+- Not needed but always a good habit to add a parent call<br>
 ![image](https://github.com/user-attachments/assets/0c4ff70f-ef9b-4786-99b5-592969b462a9)
 - Add a print string like this
 ![image](https://github.com/user-attachments/assets/6f201cc6-4382-4a0e-a0f7-4f4c430330f6)
