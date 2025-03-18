@@ -1,4 +1,6 @@
 # Getting started
+![image](https://github.com/user-attachments/assets/80b72593-dbc9-4139-ad5e-268a7f675d2c)
+
 
 ## install visual studio
 - Download Visual Studio Community 2022 [https://visualstudio.microsoft.com/vs/community/](https://visualstudio.microsoft.com/vs/community/)
