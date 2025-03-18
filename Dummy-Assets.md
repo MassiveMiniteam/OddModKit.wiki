@@ -3,7 +3,7 @@ This is a tool that helps you reuse content of the game. The idea is to create d
 
 Some assets might be listed but are stipped out during build.
 
-- To use go to "OddModKit" and select "Open Asset Dump Importer"<br>
+- To use it go to "OddModKit" and select "Open Asset Dump Importer"<br>
 ![image](https://github.com/user-attachments/assets/6a794637-4299-422f-9de2-707c0cf88664)
 - You can search or look for assets that you want to create<br>
 ![image](https://github.com/user-attachments/assets/e7daae0a-f8b9-4c04-9bab-7d6742b36853)
