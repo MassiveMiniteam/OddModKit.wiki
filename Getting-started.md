@@ -88,3 +88,6 @@ Make sure to pick the top "ModBase", the other below are from other Mods!<br>
 ![image](https://github.com/user-attachments/assets/a24fae31-a240-4d76-b479-1800f0a7c7a3)
 - Click "Upload", your mod should show up here [Workshop](https://steamcommunity.com/workshop/browse/?appid=1817800&browsesort=trend&section=readytouseitems)
 - If you want to make your mod public you can switch the visibility in steam to public
+
+## Done
+- Continue [[Dummy Assets|Dummy-Assets]] and [[Mod Architecture|Mod-Architecture]]
