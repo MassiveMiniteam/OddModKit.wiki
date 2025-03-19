@@ -19,7 +19,8 @@
 
 
 ## clone or fork repo
-- Todo
+- clone the repo
+
 ## generate solution
 - Right click the "Loc.uproject" and select "Generate Visual Studio project files"
 ![image](https://github.com/user-attachments/assets/ccaf90bf-c0a2-4635-ad24-6f36e5bdbbfa)
