@@ -89,6 +89,7 @@ Make sure to pick the top "ModBase", the other below are from other Mods!<br>
 
 ## upload mod
 - Make sure steam is running and with the editor open shows "Oddsparks" as running (dont actually start it)
+- Make sure you agreed to the terms at [workshoplegalagreement](http://steamcommunity.com/sharedfiles/workshoplegalagreement)
 - Click "Create Steam Item" this should create the steam item in the workshop
 - Click "Upload To Steam" and select "Build before" if you want to rebuild (or if you havent yet)
 ![image](https://github.com/user-attachments/assets/a24fae31-a240-4d76-b479-1800f0a7c7a3)
