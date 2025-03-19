@@ -11,6 +11,9 @@ For the **Content**:
 We use a tool to generate the C++ headers of our code. We don't ship the gameplay code but basically everything around it for you to know how types and functions look like. You can call them but they will only work within the runtime.<br>
 The tool exposes a bit more properties so it might show cached properties that you dont really want to set in design time.
 
+## Log Files
+Log files are under `%localappdata%/Loc/Saved/Logs/Loc.log`.
+
 ## ModBase
 ModBase is the entry point of every mod. It needs to be implemented in a blueprint called "ModBase".<br>
 You can implement **OnModEnabled** and **OnModDisabled** to react to the mod beeing loaded and unloaded. Like changing CDOs or something else. <br>
