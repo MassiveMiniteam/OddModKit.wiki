@@ -82,7 +82,7 @@ Make sure to pick the top "ModBase", the other below are from other Mods!<br>
 - Select "Mods" in the main menu, enable your mod and click "Accept"<br>
 ![image](https://github.com/user-attachments/assets/c40d07af-f198-4312-9de7-7f45c3bd45ed)
 - Launch the game and load a game or start a new one.
-- Check the log at %localappdata%/Loc/Saved/Logs/Loc.log
+- Check the log at `%localappdata%/Loc/Saved/Logs/Loc.log`
 - Observe that the log is printed<br>
 ![image](https://github.com/user-attachments/assets/4e818d76-6a30-4434-b0a4-1c72cddfa662)
 
