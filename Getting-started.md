@@ -33,7 +33,7 @@
 ## start project
  - if the file extension is not recognized, kill the Epic Games Launcher and restart it to get the popup:
 ![image](https://github.com/user-attachments/assets/3ce9af60-bde9-4457-81bb-f1a76c01f4b8)
-- Run "Run.bat" to open Unreal
+- Run "run.bat" to open Unreal
 - Build missing modules<br>
 ![image](https://github.com/user-attachments/assets/6f25166c-031c-4c56-b6d4-27f850a8c175)
 - Wait until Unreal opens
