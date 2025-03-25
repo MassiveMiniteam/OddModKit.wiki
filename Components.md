@@ -5,3 +5,12 @@ You can map animation containers to GameplayTags<br>
 ![image](https://github.com/user-attachments/assets/39cfcc72-229e-4b7f-8934-0eb24179975b)<br>
 Play and Stop via GameplayTag or container<br>
 ![image](https://github.com/user-attachments/assets/d2748887-ccb9-4852-82ca-788513d787c7)
+
+## PositionSimulationComponent
+This holds position, gridposition and rotation for almost all actors.<br>
+The GridAreaRegistrationStrategy defines how it registers to the grid, this is "Radius" for units like Sparks and "GridObject" for objects that have a footprint and register to grid cells.<br>
+It also handles pushback of units.
+
+## FactionSimulationComponent
+This defines the faction of the object and hence if an enemy can or should attack this unit or object.
+
