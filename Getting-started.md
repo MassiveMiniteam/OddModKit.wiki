@@ -39,8 +39,6 @@
 - install Oddsparks
 - add "-EnableLoggingInShipping" to the steam launch arguments
 
-![grafik](https://github.com/user-attachments/assets/da1359b9-e7c5-40e8-821d-c1933b4deaa8)
-
 
 ## Start Project
  - if the file extension is not recognized, kill the Epic Games Launcher and restart it to get the popup:
