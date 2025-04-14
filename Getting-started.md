@@ -37,7 +37,12 @@
 ## Setup Steam
 - log into steam
 - install Oddsparks
-- add "-EnableLoggingInShipping" to the steam launch arguments
+
+if you want to launch and test your mod over steam add these launch options:
+- "-EnableLoggingInShipping" 
+- "-ModsDir="Path/To/Your/Modkitfolder/saved/stagedmods/upload"
+
+![grafik](https://github.com/user-attachments/assets/8f5746d6-3b5c-42e2-b164-a5b97cd5c639)
 
 
 ## Start Project
