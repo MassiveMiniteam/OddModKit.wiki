@@ -39,7 +39,7 @@
 - install Oddsparks
 - add "-EnableLoggingInShipping" to the steam launch arguments
 
-![grafik](https://github.com/user-attachments/assets/cdea964e-03c3-46e2-ade0-d11055de1bfb)
+![grafik](https://github.com/user-attachments/assets/da1359b9-e7c5-40e8-821d-c1933b4deaa8)
 
 
 ## Start Project
