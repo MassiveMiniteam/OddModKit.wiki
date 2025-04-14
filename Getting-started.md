@@ -2,13 +2,13 @@
 ![image](https://github.com/user-attachments/assets/80b72593-dbc9-4139-ad5e-268a7f675d2c)
 
 
-## install visual studio
+## Install Visual Studio
 - Download Visual Studio Community 2022 [https://visualstudio.microsoft.com/vs/community/](https://visualstudio.microsoft.com/vs/community/)
 - Install the downloaded "Visual Studio Installer"
 - Select and install these components:
 ![image](https://github.com/user-attachments/assets/21cefe48-ae83-431a-a9aa-65f86827d4f0)
 
-## install ue5.5.1
+## Install ue5.5.1
 - Download the Epic Games Launcher [https://www.unrealengine.com/en-US/download](https://www.unrealengine.com/en-US/download)
 - Install the downloaded "Epic Games Launcher"
 - Start Epic Games Launcher
@@ -18,21 +18,24 @@
 - Launch the engine once to install prerequisites
 
 
-## clone or fork repo
+## Clone or Fork Repo
 - clone the repo
 
-## generate solution
+## Generate Solution
 - Right click the "Loc.uproject" and select "Generate Visual Studio project files"
 ![image](https://github.com/user-attachments/assets/ccaf90bf-c0a2-4635-ad24-6f36e5bdbbfa)
 - Wait until it finishes, this should complete without errors and should create a "Loc.sln" solution file<br>
 ![image](https://github.com/user-attachments/assets/f51621dc-23cf-4cf2-ba68-e5c1f6e63963)
+- This may take several minutes to complete.
 
-## setup steam
+## Setup Steam
 - log into steam
 - install Oddsparks
 - add "-EnableLoggingInShipping" to the steam launch arguments
+![grafik](https://github.com/user-attachments/assets/cdea964e-03c3-46e2-ade0-d11055de1bfb)
 
-## start project
+
+## Start Project
  - if the file extension is not recognized, kill the Epic Games Launcher and restart it to get the popup:
 ![image](https://github.com/user-attachments/assets/3ce9af60-bde9-4457-81bb-f1a76c01f4b8)
 - Run "run.bat" to open Unreal
@@ -41,7 +44,7 @@
 - Wait until Unreal opens
 - Oddsparks should be shown as running in steam now
 
-## setup editor
+## Setup Editor
 - Find "EUW_Builder" in the Content Browser under /Content/Editor/EUW_Builder, right click it and select "Run Editor Utility Widget"<br>
 ![image](https://github.com/user-attachments/assets/2794759b-4a99-45c1-815b-aeed40166e9d)
 - Dock it - this is the main editor tool to build mods
@@ -50,7 +53,7 @@
 ![image](https://github.com/user-attachments/assets/1edf0184-23e5-4160-be77-997be5328ea8)
 - Set the "Oddsparks Steam Directory" to your Oddsparks installation directory
 
-## create new empty mod
+## Create New Empty Mod
 - Create a new folder under /Content/Mods/ for example "TestMod" <br>
 ![image](https://github.com/user-attachments/assets/4cb2285b-16fc-4c50-9c65-5c9392c25bd3)
 - In the folder, create a new Blueprint of type "ModBase" and call it "ModBase"<br>
@@ -89,7 +92,7 @@ Make sure to pick the top "ModBase", the other below are from other Mods!<br>
 ![image](https://github.com/user-attachments/assets/4e818d76-6a30-4434-b0a4-1c72cddfa662)
 
 
-## upload mod
+## Upload Mod
 - Make sure steam is running and with the editor open shows "Oddsparks" as running (dont actually start it)
 - Make sure you agreed to the terms at [workshoplegalagreement](http://steamcommunity.com/sharedfiles/workshoplegalagreement)
 - Click "Create Steam Item" this should create the steam item in the workshop
