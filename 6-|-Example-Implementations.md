@@ -1,3 +1,5 @@
+##Sample Workstation
+
 In this step-by-step guide we show how to setup a new workstation with the Modkit.
 
 - Create a new blueprint "BP_S_SampleWorkstation" inherting from "BP_S_Workstation_Base"
