@@ -10,4 +10,8 @@ However, some other GridObjects may also use Constructable Configs even though t
 
 
 ## GridObject
+GridObjects are a subclass of SimulationActors. As a rule of thumb GridObjects are the base class for everything that is “static” in the game: Workstations, Harvestables, Items, Shrines etc… 
+
+They occupy space on the grid and register on specific cells. On which cells they register is determined by the ObjectSize and AdditionalCells Properties. 
+
 ## Placementrules
