@@ -14,4 +14,11 @@ GridObjects are a subclass of SimulationActors. As a rule of thumb GridObjects a
 
 They occupy space on the grid and register on specific cells. On which cells they register is determined by the ObjectSize and AdditionalCells Properties. 
 
-## Placementrules
+## Placement Rules
+As the name indicates, PlacementRules determine whether a GridObject can be placed at the given location and rotation. Placement rules are checked additively, meaning they all have to return true for the object to be validly placed. 
+
+GridObjects have a function called GetPlacementResult, this returns a GridObjectPlacementResult struct, containing all valid and invalid tiles. Internally, the simpler CanBePlaced function evaluates the result of GetPlacementResult.
+
+Example of placement rule usage for the sawbench:
+![grafik](https://github.com/user-attachments/assets/ab3e3b7c-6e5c-4b50-9102-4e32bdde5bcf)
+
