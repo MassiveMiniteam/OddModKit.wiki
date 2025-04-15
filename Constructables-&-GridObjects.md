@@ -1,5 +1,5 @@
 ## ConstructableConfig
-Constructable Configs are Unlockables that contain data about buildings in Oddsparks. They are of the type UnlockableDataAsset and their main purpose is to determine which buildings are availble to the player in their build menu. 
+Constructable Configs are [Unlockables](https://github.com/MassiveMiniteam/OddModKit/wiki/Quests-&-Unlockables) that contain data about buildings in Oddsparks. They are of the type UnlockableDataAsset and their main purpose is to determine which buildings are availble to the player in their build menu. 
 
 In this config properties like the SimulationActorClass of a building are set as well as their name and cost. Other settings define if this constructable should show up in the build menu or in glossary.
 
