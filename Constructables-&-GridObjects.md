@@ -5,8 +5,9 @@ In this config properties like the SimulationActorClass of a building are set as
 
 However, some other GridObjects may also use Constructable Configs even though they are not buildable by the player. For example Shrines or Teleporters. This is useful because constructable configs are also used to display glossary information or determine whether a building can be deconstructed or relocated.
 
+
 ![grafik](https://github.com/user-attachments/assets/76fa8623-866c-4366-ad81-9e6c1d82fc3e)
-example of a constructable config
+
 
 ## GridObject
 ## Placementrules
