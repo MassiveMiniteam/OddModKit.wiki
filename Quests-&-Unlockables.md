@@ -7,15 +7,15 @@ If a quest is accepted, the quest manager spawns a QuestInstance, an Actor that 
 
 The QuestManager has various useful events
 * OnQuestCompleted
-        - Called when any quest was completed
+    - Called when any quest was completed
 *  OnQuestAborted
-        - Not used in the game, but the functionality to abort quests is there. So this is called when a quest got aborted.
+    - Not used in the game, but the functionality to abort quests is there. So this is called when a quest got aborted.
 *  OnNewQuestAccepted
-        - Called when a new quest is accepted
+    - Called when a new quest is accepted
 *  OnAnyQuestStepUpdated
-        - Called when any quest step behavior was updated
+    - Called when any quest step behavior was updated
 *  OnUpdateAvailableQuests
-        - Notifier event that’s called after accepting, completing or aborting any quest or unlocking any Unlockable. This is used to notify Quest Givers that there may be new quests available to them.
+    - Notifier event that’s called after accepting, completing or aborting any quest or unlocking any Unlockable. This is used to notify Quest Givers that there may be new quests available to them.
 
 ## QuestConfig
 A quest config defines how a quest is played out and visualized in the game. It determines when it becomes available, who ist the quest giver, which steps need to be completed and what the player rewards are. 
