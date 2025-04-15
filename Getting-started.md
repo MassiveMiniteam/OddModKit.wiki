@@ -38,13 +38,13 @@
 - log into steam
 - install Oddsparks
 
-If you later want to launch and test your mod over steam, add these launch options:
+If you want to launch and test your mod directly over steam, add these launch options:
 - "-EnableLoggingInShipping" 
 - "-ModsDir="Path/To/Your/Modkitfolder/saved/stagedmods/upload"
 
 ![grafik](https://github.com/user-attachments/assets/8f5746d6-3b5c-42e2-b164-a5b97cd5c639)
 
-You can also start the game via the "Launch Game" Button from within the Builder Utility Widget inside Unreal. 
+You can also start the game via the "Launch Game" Button from the Builder Utility Widget inside Unreal. The game will then start with the right launch options.
 
 ![grafik](https://github.com/user-attachments/assets/24f23fc3-41d4-4bb5-b5d1-7576513a460c)
 
