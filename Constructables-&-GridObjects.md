@@ -20,5 +20,6 @@ As the name indicates, PlacementRules determine whether a GridObject can be plac
 GridObjects have a function called GetPlacementResult, this returns a GridObjectPlacementResult struct, containing all valid and invalid tiles. Internally, the simpler CanBePlaced function evaluates the result of GetPlacementResult.
 
 Example of placement rule usage for the sawbench:
+
 ![grafik](https://github.com/user-attachments/assets/ab3e3b7c-6e5c-4b50-9102-4e32bdde5bcf)
 
