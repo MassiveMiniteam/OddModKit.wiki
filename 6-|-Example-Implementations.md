@@ -1,4 +1,4 @@
-##Sample Workstation
+## Sample Workstation
 
 In this step-by-step guide we show how to setup a new workstation with the Modkit.
 
