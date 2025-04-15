@@ -1,4 +1,16 @@
-## todo
+## Unlockable Data Assets
+
+Unlockable Data Assets (or short “Unlockables”) are the core of progession in Oddsparks. They have an Unlock function and some basic configurations, like name, description and icon references. 
+
+Most of the times they are used as a base class for more specific Unlockables. Namely:
+
+- ConstructableConfigs
+- Recipes
+- Quests
+- etc..
+
+If the Unlock function is called, we store a reference to the Data Asset in the UnlockHandlingSimulationComponent. The UnlockHandlingSimulationComponent dispatches an event (OnItemUnlocked) that notifies other game elements about this unlock.
+
 ## QuestManager
 The QuestManager is a SimulationActorComponent that handles the quest progression in the game. 
 It handles Accepting, Completing and Pinning Quests and has various getter functions to retrieve for example active or completed quests
@@ -38,4 +50,3 @@ Important configurations are:
 
 
 ## Dialogs
-## Unlockables
