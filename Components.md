@@ -18,3 +18,6 @@ It also handles pushback of units.
 ## FactionSimulationComponent
 This defines the faction of the object and hence if an enemy can or should attack this unit or object.
 
+## RecipeProcessorSimulationComponent
+Handles the crafting of recipes on workstations. Crafts a recipe if the needed items are in the input inventory and the output inventory can hold the result. 
+
