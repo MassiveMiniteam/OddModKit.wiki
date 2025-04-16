@@ -8,6 +8,19 @@ Play and Stop via GameplayTag or container<br>
 
 ![image](https://github.com/user-attachments/assets/d2748887-ccb9-4852-82ca-788513d787c7)
 
+
+## InteractionPresentationComponent
+
+- Handles Primary and Secondary Interaction on Actors
+- Interactions are implementated in UInteractionStrategy
+- Determines whether outlines or other highlight effects should be applied
+
+- Needs an OutlineComponent and an OnHoverComponent 
+- Needs an InterationSimulationComponent as well on the related Simulation Actor
+
+![grafik](https://github.com/user-attachments/assets/2e73a7cb-08a1-4ea3-be89-0c5ce7dacf34)
+
+
 # Simulation Components
 
 ## PositionSimulationComponent
