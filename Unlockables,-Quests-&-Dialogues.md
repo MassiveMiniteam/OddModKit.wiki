@@ -57,4 +57,37 @@ Boss quests use the ABossQuestInstance, that handle the start and stop of boss p
 The QuestGiverSimulationComponent is attached to NPCs that provide quests for the player. The component knows which quests are available for the NPC and which quests can be completed or are currently active. It returns the quest state as an enum EQuestState (Unknown, Available, Accepted, Completed).
 
 
-## Dialogs
+## Dialogues
+Players often encounter dialogues in Oddsparks. Be it for the interaction with NPCs or the unlocking of shrines - dialogues are the main driver of Oddsparks narration. 
+
+Technically they consist of serveral components and pieces of data. In this part of the documentation we want to highlight their most important parts. 
+
+
+### DialoguePlayerComponent
+
+The UDialoguePlayerComponent is a component that is attached to the player. This component is responsible to show the dialogue and create the according UI. 
+
+
+### DialogueConfig
+
+The Dialogue Config holds an array of dialogue slides and some additional dialogue configurations
+
+![grafik](https://github.com/user-attachments/assets/a4146669-1f2d-427c-9225-686feb531288)
+
+
+
+### DialogueSlide
+
+Dialogue Slides contain the actual dialogue info. The dialogue line is responsible for the text. The tag property defines the headline, the icon and the voiceline that is played along the the slide. The slides receives this information from the SpeakerData DataAsset.
+
+
+### SpeakerData
+
+A mapping of a gameplay tags to VoicelineSensationData. VoicelineSensationData contains:
+
+- Healine
+- Image
+- Voiceline
+
+![grafik](https://github.com/user-attachments/assets/8bd4b4c7-6151-4550-8288-fa5659fa7a7a)
+
