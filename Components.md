@@ -21,3 +21,10 @@ This defines the faction of the object and hence if an enemy can or should attac
 ## RecipeProcessorSimulationComponent
 Handles the crafting of recipes on workstations. Crafts a recipe if the needed items are in the input inventory and the output inventory can hold the result. 
 
+##FactionSimulationComponent
+Defines the faction of a Simulation Actor. 
+
+![grafik](https://github.com/user-attachments/assets/d6a08b3e-7bf7-4d76-b637-b69d91e6feb8)
+
+Determines whether a Simulation Actor is considered as attackable target by the other faction. 
+
