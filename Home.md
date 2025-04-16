@@ -9,4 +9,4 @@ To setup the ModKit go here [Getting Started](https://github.com/MassiveMiniteam
 
 For an introduction how Oddsparks is setup head here [Oddsparks Architecture](https://github.com/MassiveMiniteam/OddModKit/wiki/2-%7C-Oddsparks-Architecture)
 
-If you need help check [[FAQ|FAQ]] or join the [discord](https://discord.com/invite/45SzrRMUhy)
+If you need help check [FAQ](https://github.com/MassiveMiniteam/OddModKit/wiki/5-%7C-FAQ) or join the [discord](https://discord.com/invite/45SzrRMUhy)
