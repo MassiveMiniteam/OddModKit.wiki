@@ -28,3 +28,7 @@ Defines the faction of a Simulation Actor.
 
 Determines whether a Simulation Actor is considered as attackable target by the other faction. 
 
+## HealthSimulationComponent
+Handles logic regarding the health of a Simulation Actor. The component does not store the health itself, but applies a Gameplay Effect that sets the related values on the StatsComponent. So, the current and max health values are actually stored on the StatsComponent. 
+
+
