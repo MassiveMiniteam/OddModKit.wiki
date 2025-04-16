@@ -54,7 +54,7 @@ Boss quests use the ABossQuestInstance, that handle the start and stop of boss p
 
 
 ## QuestGiver
-
+The QuestGiverSimulationComponent is attached to NPCs that provide quests for the player. The component knows which quests are available for the NPC and which quests can be completed or are currently active. It returns the quest state as an enum EQuestState (Unknown, Available, Accepted, Completed).
 
 
 ## Dialogs
