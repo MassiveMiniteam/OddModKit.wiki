@@ -44,7 +44,7 @@ Important configurations are:
     - Data Assets that are unlocked when the quest is finished (Can be recipes, other prerequisites or tier unlockables)
 
 ## QuestInstance
-The instanced version of a quest. A quest instance is a SimulationActor that is spawned when a quest gets accepted. It contains references to the single QuestStepBehaviors and knows its QuestData. It handles the auto completion, if the quest is set to auto-complete. 
+The instanced version of a quest. A quest instance is a SimulationActor that is spawned when a quest gets accepted. It contains references to the single QuestStepBehaviors and knows its QuestData as well as their QuestGiver. It handles the auto completion, if the quest is set to auto-complete. 
 
 Most quests use the base class of the QuestInstance. However, some have a specific implementation: namely, the Monument Quests and Boss Quests. 
 
