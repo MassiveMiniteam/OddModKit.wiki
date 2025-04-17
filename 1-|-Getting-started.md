@@ -109,9 +109,10 @@ Make sure to pick the top "ModBase", the other below are from other Mods!<br>
 
 ![image](https://github.com/user-attachments/assets/e9a3ca64-6e7d-4e90-a8e0-6a62d3c22844)
 
+
 - Set the values as follows, choose a ChunkID that is >= 10
 
-![image](https://github.com/user-attachments/assets/9bd6dcff-4025-42ed-ad12-190bdad7ac3b)
+![image](https://github.com/user-attachments/assets/b2d6c026-fc30-4e54-a1df-d4e403465e0b)
 
 - Go to the ModKit Developer Settings by clicking the "Open Settings" button in the Mod Builder Window
 - Add a new Entry to the "Mod Definitions" and fill in as follows
