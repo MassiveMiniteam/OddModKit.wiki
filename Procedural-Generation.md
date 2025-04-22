@@ -36,3 +36,11 @@ Defines a (World-)Cell and what generators should run.
 Used for landscape generation and as NoiseGenerators (to distribute objects with a noise).
 
 ![image](https://github.com/user-attachments/assets/e088a161-9248-496c-8504-adaca6710f0f)
+
+## ChunkSpawnerSimulationComponent
+
+Keeps a chunk (or multiple) loaded once the chunk is loaded around the PositionComponent.
+
+## CellLoaderSimulationComponent
+
+Triggers the generators of the (World-)Cells around the PositionComponent.
