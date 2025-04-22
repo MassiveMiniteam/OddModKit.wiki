@@ -28,9 +28,6 @@ This holds position, gridposition and rotation for almost all actors.<br>
 The GridAreaRegistrationStrategy defines how it registers to the grid, this is "Radius" for units like Sparks and "GridObject" for objects that have a footprint and register to grid cells.<br>
 It also handles pushback of units.
 
-## FactionSimulationComponent
-This defines the faction of the object and hence if an enemy can or should attack this unit or object.
-
 ## RecipeProcessorSimulationComponent
 Handles the crafting of recipes on workstations. Crafts a recipe if the needed items are in the input inventory and the output inventory can hold the result. 
 
