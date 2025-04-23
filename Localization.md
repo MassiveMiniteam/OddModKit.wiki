@@ -5,7 +5,7 @@
 
 ![image](https://github.com/user-attachments/assets/eac03b6a-0b01-439c-818a-04cf5e7ae226)
 
-- Open the Localization Dashboard and select the "Game" Target, add your language like "Finnish"
+- Open the Localization Dashboard and select the "Game" Target, add your language like "Finnish" (hover over to see the ID, you need that later, here its "fi")
 
 ![image](https://github.com/user-attachments/assets/8557ad93-a9d7-4130-89b0-2aa89358b869)
 
@@ -18,6 +18,9 @@
 
 ![image](https://github.com/user-attachments/assets/20395c7e-1657-493d-b2b5-ee30d1420d24)
 
+- In your ModBase add your language ID to the "Modded Languages" like **fi**
+- Go to your packaging settings and select the language to package
 
+![image](https://github.com/user-attachments/assets/7092da50-4860-425b-8b47-28998de2fa8d)
 
-- In your ModBase add your language ID to the "Modded Languages" like **
+- Build your mod
