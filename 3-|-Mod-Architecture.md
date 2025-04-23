@@ -14,6 +14,10 @@ The tool exposes a bit more properties so it might show cached properties that y
 ## Log Files
 Log files are under `%localappdata%/Loc/Saved/Logs/Loc.log`.
 
+## General
+
+We heavily use components in Oddsparks. If you want to extend the functionality of something its generally the best when you create a new component for it and attach it where you want the functionality.
+
 ## ModBase
 ModBase is the entry point of every mod. It needs to be implemented in a blueprint called "ModBase".<br>
 You can implement **OnModEnabled** and **OnModDisabled** to react to the mod beeing loaded and unloaded. Like changing CDOs or something else. <br>
@@ -43,3 +47,16 @@ todo
 
 ## ModSimulationActor
 Behaves like other SimulationActors (see [[Oddsparks Architecture|Oddsparks-Architecture]]) and will be spawned on savegame load if they dont exist.
+
+## ActorHooks
+
+You can inherit from **USimulationActorHook** and map it to a target class in your **ModBase**. This hook will be called for each spawned and destroyed actor. It will not get instantiated. This is the easiest way to add a component or modify an existing one. You need to use the **Dummy Asset Importer** to reference existing classes.
+
+When you want to add a component that supports savegames, you need to rename the component after adding to ensure the same name. It also needs to happen in **OnSimulationActorPreDeserialize** to be called before the serialization code runs.
+
+![image](https://github.com/user-attachments/assets/1a24ecd8-94d7-4aee-88c9-12ec2f32535a)
+
+
+## WidgetHooks
+
+WidgetHooks are similar to ActorHooks but for widgets.  
