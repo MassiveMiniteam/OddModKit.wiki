@@ -24,3 +24,8 @@
 ![image](https://github.com/user-attachments/assets/7092da50-4860-425b-8b47-28998de2fa8d)
 
 - Build your mod
+
+
+## How to add your own strings
+
+To add a text, just create a new StringTable in your mod directory, add the key and text. Press Gather in the localization dashboard and translate as usual
