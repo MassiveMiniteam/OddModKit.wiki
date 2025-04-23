@@ -8,3 +8,7 @@ _You can subclass **UCopyToolUsableSimulationComponent** and then add your value
 
 ### My mod does not properly upoad to the steam workshop?
 _When you use an "Icon" like the RecipeSwitcher sample, make sure the icon is < 1MB_
+
+### After the game updated, my mod crashes
+_Make sure you have version controlled your mod! The next step is a bit dangerous_
+_Unzip the pdb.zip in Loc/Binaries (so that the .pdb is in the same folder as the .exe) to see the offending asset on crash. Right click the asset in Unreal and select **Fixup Dummy References**_
