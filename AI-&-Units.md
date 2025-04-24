@@ -18,5 +18,17 @@ They still use the normal BehaviorTree but you need to use our **LocSequence**, 
 ![image](https://github.com/user-attachments/assets/b7dc94c3-3ff6-4a27-bf84-5d34a2ab170b)
 
 ## States
+
+A State refernces the behavior tree that runs during that state and sets up the needed blackboard variables in OnStateEntered. Unless the "LoopBehavior" is true, the state exits when the behavior tree finishes.
+
 ## Pathfinding
+
+The **PathFinderSimulationComponent** handles starting a pathfinding request. The **UnitMovementSimulationComponent** uses that component and moves the actor along the calculated path.
+
+The pathfinding is a simple A* with some conditions like jumping and moving through corrupted buildings.
+
+The PushbackSimulationSubsystem handles that units collide with each other (if their bitmask says so) but the pathfinding does not know about it.
+
 ## GridMovement
+
+Movement on a path is different. Every GridCell has 4 subgrid positions and the **USubGridMovementSimulationComponent** handles movement over those positions
