@@ -23,3 +23,5 @@ Predicted components that dont get used for 60s are destroyed.
 Spark throwing is predicted. That means on the local client we throw the spark immediately. To hide the latency of 300ms, the duration of the throw is 300ms longer for the local client than for other clients. 
 
 ## other
+
+We also predict common interactions like placing a building or other interactions that need to feel snappy.
