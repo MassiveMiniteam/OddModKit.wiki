@@ -18,6 +18,9 @@ Log files are under `%localappdata%/Loc/Saved/Logs/Loc.log`.
 
 We heavily use components in Oddsparks. If you want to extend the functionality of something its generally the best when you create a new component for it and attach it where you want the functionality.
 
+When you want to find out how something is implemented or if you want to extend it you need to use [Dummy Assets](https://github.com/MassiveMiniteam/OddModKit/wiki/4-%7C-Dummy-Assets).<br>
+With dummy assets you can lookup what components we use for actors and reference anything that we implemented yourself. For example adding a new workstation, you can inherit from the Dummy Asset **BP_S_Workstation_Base** just like our Sawbench. It will create and add all the component dummy assets too.
+
 ## ModBase
 ModBase is the entry point of every mod. It needs to be implemented in a blueprint called "ModBase".<br>
 You can implement **OnModEnabled** and **OnModDisabled** to react to the mod beeing loaded and unloaded. Like changing CDOs or something else. <br>
