@@ -342,23 +342,23 @@ Height (in the CharacterHeight RVT) | Character Height
 
 <h3>Create</h3>
 <p>Generally it’s enough to just use a material derived from M_GrassMask on a plane, but if you want to make your own, this is how you could set yours up. You could use MF_GrassMask_Create.</p>
-<p><img src="attachment:ea17ec02-07c7-4013-b0ec-af9ca19bfe30:image.png" alt="image.png"></p>
+![MF_GrassMask_Create](https://github.com/user-attachments/assets/d0870cc7-1b5b-4cbe-afdb-8945077e56e1)
 <p>you can use a texture to create the shape of the grass mask, or use a radial or rectangular shape provided by the material function. You can define if the mask is meant to bend plants, mask them away, and/or flatten them. You can set the character/building/etc.’s height, as well as the depth they can burrow through snow (in percentage 0-1)</p>
 <p>The Opacity created by the material function is just the shape of the grass mask.</p>
 <p>On the plane Make sure to add the correct RVTs (Grassmask and CharacterHeight for example) to the “Draw in Virtual Textures” array. Make sure to also set “Never” on Draw in Main Pass, so you don’t see it in-game. You should also add the Component Tags “ExludeFromMaterialAdjustDefault”, “Grassmask”, “grassmask”, “NoOutline” (there were a few typos involved :D)</p>
 <h3>Apply</h3>
 <p>With MF_GrassMask_Apply you can easily use the data from the grassmask, for instance here is an example of how it can be used.</p>
-<p><img src="attachment:441bd4e6-4a7e-4d1c-a6ca-fe59c8fd2b6a:image.png" alt="image.png"></p>
+![MF_GrassMask_Apply](https://github.com/user-attachments/assets/f05d9a03-4644-42c9-ba1d-fda8aaaa548c)
 <p>In this example it’s a plant that can be bent sideways, but also receives from the vertex color blue channel how dense the plant is, to receive some resistance to being bent. You just add the result of this to the world position offset of your material and it’ll work. Don’t forget that world position offset is a vector3, which is why we need to append a 0 for the Z axis in the example.</p>
 <h3>Snow</h3>
 <p>Snow is simpler and isn’t widely used, so there’s no material function for it.</p>
-<p><img src="attachment:ebee0d78-f24b-45f2-a711-316d7896ce1d:image.png" alt="image.png"></p>
+![snow material](https://github.com/user-attachments/assets/1e6518d8-b082-4d41-a069-384b2894df24)
 <p>We access the grassmask RVT, and take the blue channel from the base color. We have a special curve C_SnowCurve in CA_EnvironmentCurves which controls how the snow reacts color and shape-wise closer to the (for instance) character.
 With Absolute Depth you can control if the snow goes all the way down, or only up to a certain height.</p>
 <h2>Foliage sway</h2>
 <p>The swaying trees and plants are handled by MF_FoliageSway. It relies on a couple of things, like the biome’s wind speed and direction.</p>
 <p>Our default implementation looks like this. We just add into the world position offset.</p>
-<p><img src="attachment:a525172b-8c66-4ed3-a0ad-9813965fdd50:image.png" alt="image.png"></p>
+![MF_FoliageSway](https://github.com/user-attachments/assets/b61f9eaa-e0c4-43a7-a74f-4038a3329aef)
 <p>Branch Height Stiffness reduces rustling of plant parts further from the center the lower it is on the plant. Avoids too much rustling on what would otherwise be pretty stiff branches.</p>
 <p>Branch Stiffness also reduces rustling, but across the entire plant. Here we have it controlled by vertex color channel green. The more green, the less stiff that part is. (a trunk would have no green at all)</p>
 <p>The higher the rotation stiffness, the less the plant rotates with the wind.</p>
