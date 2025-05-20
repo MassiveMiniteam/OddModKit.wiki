@@ -25,6 +25,7 @@ If you need help check [FAQ](https://github.com/MassiveMiniteam/OddModKit/wiki/5
 * [Items & Inventories](https://github.com/MassiveMiniteam/OddModKit/wiki/Items-&-Inventories)
 * [Localization](https://github.com/MassiveMiniteam/OddModKit/wiki/Localization)
 * [Lockstep Prediction](https://github.com/MassiveMiniteam/OddModKit/wiki/Lockstep-Prediction)
+* [Materials](https://github.com/MassiveMiniteam/OddModKit/wiki/Materials)
 * [Player Character](https://github.com/MassiveMiniteam/OddModKit/wiki/Player-Character)
 * [Procedural Generation](https://github.com/MassiveMiniteam/OddModKit/wiki/Procedural-Generation)
 * [Unlockables, Quests & Dialogues](https://github.com/MassiveMiniteam/OddModKit/wiki/Unlockables,-Quests-&-Dialogues)
