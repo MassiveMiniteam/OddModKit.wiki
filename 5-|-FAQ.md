@@ -16,3 +16,6 @@ _Right click the asset in Unreal and select **Fixup Dummy References**_
 
 ### I want to mod a new language into the game
 _[Localization](https://github.com/MassiveMiniteam/OddModKit/wiki/Localization)_
+
+### Do I have to upload my mod to the Workshop to test it?
+_No, you can test locally. Uploading is invisible until you make it public, and you can delete it easily._
