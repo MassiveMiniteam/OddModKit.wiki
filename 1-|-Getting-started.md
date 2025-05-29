@@ -54,7 +54,9 @@ You can also start the game via the "Launch Game" Button from the Builder Utilit
 
 ![image](https://github.com/user-attachments/assets/3ce9af60-bde9-4457-81bb-f1a76c01f4b8)
 
-- Run "run.bat" to open Unreal
+- Run "run.bat" to open Unreal<br>
+If it doesn't work, you probably need to add your engine folder [UE-Dir]/Engine/Binaries/Win64 to your path environment variable
+
 - Build missing modules<br>
 
 ![image](https://github.com/user-attachments/assets/6f25166c-031c-4c56-b6d4-27f850a8c175)
