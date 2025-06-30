@@ -308,14 +308,14 @@ Color 6 | Only if more colors enabled, Blue channel 0-127
 <p>A Poncho Pattern can also be its own material. this is useful if you don’t want the normal poncho pattern system and instead want to achieve something specific (for instance the pride flags)</p>
 <h2>Color Distribution per body part</h2>
 
-Color # | Hair | Body | Poncho | Head Accessory | Face Accessory | Staff | Pants | Shoes | Brooch
--- | -- | -- | -- | -- | -- | -- | -- | -- | --
-Color 1 | Hair Color | Skin Color | | |  Primary Color | | Skin Color | Skin Color | Brooch Color
-Color 2 | Primary Color | | Primary Color | Primary Color | Hair Color | | Primary Color | Primary Color | Primary Color | Brooch Color
-Color 3 | Secondary Color | | Secondary Color | Secondary Color | Secondary Color | Primary Color | Tertiary Color | Secondary Color | Brooch Color
-Color 4 |  | | | Brooch Color | | Brooch Color | | Brooch Color |
-Color 5 |  | | | | | | |
-Color 6 |  | Eye Color | | | | | |
+Color # | Body| Everything Else
+-- | -- | -- 
+Color 1 | Skin Color | Skin Color 
+Color 2 | Primary Color | Primary Color
+Color 3 | Secondary Color | Secondary Color
+Color 4 | Tertiary Color | Tertiary Color
+Color 5 | Eye Color | Brooch Color
+Color 6 | Hair Color | Hair Color 
 
 
 # Plant bending & snow pathing
